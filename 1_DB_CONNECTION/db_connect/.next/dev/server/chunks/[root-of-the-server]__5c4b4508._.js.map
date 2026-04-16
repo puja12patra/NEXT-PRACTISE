@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 64, "column": 0}, "map": {"version":3,"sources":["file:///D:/FINAL_NEXT-PRACTISE/1_DB_CONNECTION/db_connect/app/api/read-csv/route.ts"],"sourcesContent":["// app/api/read-csv/route.ts\r\n\r\n// 📁 5️⃣ Install CSV parser\r\n// npm install csv-parser\r\n\r\nimport { NextResponse } from \"next/server\";\r\nimport fs from \"fs\";\r\nimport path from \"path\";\r\nimport csv from \"csv-parser\";\r\n\r\nexport async function GET() {\r\n  const results: any[] = [];\r\n\r\n  const filePath = path.join(process.cwd(), \"public\", \"data.csv\");\r\n\r\n  return new Promise((resolve) => {\r\n    fs.createReadStream(filePath)\r\n      .pipe(csv())\r\n      .on(\"data\", (data) => results.push(data))\r\n      .on(\"end\", () => {\r\n        resolve(NextResponse.json(results));\r\n      });\r\n  });\r\n}\r\n"],"names":[],"mappings":";;;;AAAA,4BAA4B;AAE5B,4BAA4B;AAC5B,yBAAyB;AAEzB;AACA;AACA;AACA;;;;;AAEO,eAAe;IACpB,MAAM,UAAiB,EAAE;IAEzB,MAAM,WAAW,4GAAI,CAAC,IAAI,CAAC,QAAQ,GAAG,IAAI,UAAU;IAEpD,OAAO,IAAI,QAAQ,CAAC;QAClB,wGAAE,CAAC,gBAAgB,CAAC,UACjB,IAAI,CAAC,IAAA,mJAAG,KACR,EAAE,CAAC,QAAQ,CAAC,OAAS,QAAQ,IAAI,CAAC,OAClC,EAAE,CAAC,OAAO;YACT,QAAQ,gJAAY,CAAC,IAAI,CAAC;QAC5B;IACJ;AACF"}}]
+}

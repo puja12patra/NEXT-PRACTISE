@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///D:/FINAL_NEXT-PRACTISE/1_DB_CONNECTION/db_connect/app/page.tsx"],"sourcesContent":["\n\n// export default function Home() {\n//   return (\n//     <h1>MongoDB Connection</h1>\n//   );\n// }\n\n\n//\"use client\";\n\"use client\";\n\n"],"names":[],"mappings":"AAEA,mCAAmC;AACnC,aAAa;AACb,kCAAkC;AAClC,OAAO;AACP,IAAI;AAGJ,eAAe"}}]
+}
